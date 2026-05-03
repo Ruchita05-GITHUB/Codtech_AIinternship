@@ -57,12 +57,11 @@ Execution screenshots are available in the `screenshots` folder.
 
 ## 📁 Project Structure
 
-Task1_Text_Summarization/
+Codtech_task1/
 │── task1.py
 │── README.md
 │── requirements.txt
 │── screenshots/
-
 ---
 
 ## ✅ Status
